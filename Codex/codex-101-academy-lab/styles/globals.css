@@ -98,6 +98,44 @@ body {
   font-family: var(--font-sans);
 }
 
+.site-navigation {
+  background: #f1eafe;
+  border-bottom: 1px solid #e7dcf7;
+}
+
+.site-navigation__inner {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1.5rem;
+}
+
+.site-navigation__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: #302541;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.site-navigation__link:hover,
+.site-navigation__link:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+@media (max-width: 30rem) {
+  .site-navigation__inner {
+    padding: 0.5rem 1rem;
+    gap: 0 1rem;
+  }
+}
+
 /* Ensure code blocks wrap and do not scroll horizontally */
 pre {
   overflow-x: visible;

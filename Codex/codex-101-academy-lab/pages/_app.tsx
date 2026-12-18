@@ -1,7 +1,22 @@
 import "@/styles/globals.css";
 import type { AppProps } from "next/app";
 import Head from "next/head";
+import Link from "next/link";
 import { Analytics } from "@vercel/analytics/next";
+
+function SiteNavigation() {
+  return (
+    <nav className="site-navigation" aria-label="Main navigation">
+      <div className="site-navigation__inner">
+        <Link className="site-navigation__link" href="/">Home</Link>
+        <Link className="site-navigation__link" href="/about">About</Link>
+        <Link className="site-navigation__link" href="/contacts">Contact</Link>
+        <Link className="site-navigation__link" href="/documentation">Documentation</Link>
+      </div>
+    </nav>
+  );
+}
+
 export default function App({ Component, pageProps }: AppProps) {
   return <>
     <Head>
@@ -18,6 +33,7 @@ export default function App({ Component, pageProps }: AppProps) {
       <meta property="og:description" content="AGENTS.md is a simple, open format for guiding coding agents. Think of it as a README for agents." />
       <meta property="og:image" content="https://agents.md/og.png" />
     </Head>
+    <SiteNavigation />
     <Component {...pageProps} />
     <Analytics />
   </>;
